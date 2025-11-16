@@ -1,0 +1,34 @@
+User: jo, Original: 'jawa', Rot: 3, Decrypted: True, Result: 'gxtx'
+User: jo, Original: 'hallo dunia', Rot: 3, Decrypted: False, Result: 'kdoor gxqld'
+User: jo, Original: ' text ', Rot: 3, Decrypted: False, Result: ' whaw '
+User: jo, Original: 'hello word', Rot: 3, Decrypted: True, Result: 'ebiil tloa'
+User: jo, Original: ' text ', Rot: 3, Decrypted: False, Result: ' whaw '
+User: jo, Original: ' text ', Rot: 3, Decrypted: False, Result: ' whaw '
+User: jo, Original: ' text ', Rot: 3, Decrypted: False, Result: ' whaw '
+User: jo, Original: ' text ', Rot: 3, Decrypted: False, Result: ' whaw '
+User: jo, Original: 'jawa
+
+', Rot: -3, Decrypted: False, Result: 'gxtx
+
+'
+User: jio, Original: 'polisi', Rot: 3, Decrypted: True, Result: 'mlifpf'
+User: jio, Original: 'polisi
+', Rot: 3, Decrypted: False, Result: 'srolvl
+'
+User: jio, Original: 'hello word', Rot: 3, Decrypted: True, Result: 'ebiil tloa'
+User: jio, Original: 'abcd', Rot: 3, Decrypted: False, Result: 'defg'
+User: jio, Original: 'defg', Rot: -3, Decrypted: False, Result: 'abcd'
+User: jio, Original: 'abcd', Rot: -3, Decrypted: True, Result: 'defg'
+User: jio, Original: 'defg', Rot: -3, Decrypted: True, Result: 'ghij'
+User: jio, Original: 'hello word', Rot: 3, Decrypted: False, Result: 'khoor zrug'
+User: jio, Original: 'khoor zrug', Rot: -3, Decrypted: False, Result: 'hello word'
+User: jio, Original: 'hello word', Rot: 3, Decrypted: True, Result: 'ebiil tloa'
+User: jio, Original: 'ebiil tloa', Rot: -3, Decrypted: True, Result: 'hello word'
+User: jio, Original: 'aku sayang kamu', Rot: 3, Decrypted: False, Result: 'dnx vdbdqj ndpx'
+User: jio, Original: 'dnx vdbdqj ndpx', Rot: -3, Decrypted: False, Result: 'aku sayang kamu'
+User: jio, Original: 'aku sayang kamu', Rot: 3, Decrypted: True, Result: 'xhr pxvxkd hxjr'
+User: jio, Original: 'xhr pxvxkd hxjr', Rot: -3, Decrypted: True, Result: 'aku sayang kamu'
+User: jio, Original: 'i love you 3000', Rot: 3, Decrypted: False, Result: 'l oryh brx 3000'
+User: jio, Original: 'l oryh brx 3000', Rot: -3, Decrypted: False, Result: 'i love you 3000'
+User: jio, Original: 'i love you 3000', Rot: -3, Decrypted: False, Result: 'f ilsb vlr 3000'
+User: jio, Original: 'f ilsb vlr 3000', Rot: 3, Decrypted: False, Result: 'i love you 3000'
